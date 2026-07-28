@@ -117,19 +117,6 @@ The dataset contains historical cryptocurrency market information, including:
 
 ---
 
-## 📁 Repository Contents
-
-```
-📂 Cryptocurrency-Historical-Price-Analysis
-│── Cryptocurrency Dashboard.pbix
-│── Dataset.csv
-│── Crypto Data Dashboard - 1.png
-│── Crypto Data Dashboard - 2.png
-│── README.md
-```
-
----
-
 ## 👩‍💻 Author
 
 **Pallavi Kumbhar**
